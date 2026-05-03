@@ -1,0 +1,6 @@
+{
+  "name": "Gravity Flip",
+  "description": "A simple mobile-first arcade game where you tap to reverse gravity and dodge obstacles. Easy to learn, extremely hard to master.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
